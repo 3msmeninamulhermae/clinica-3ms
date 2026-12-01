@@ -3,7 +3,7 @@
 
 User-agent: *
 Allow: /
-Disallow: /comecar/
+# /comecar/ tem "noindex" na própria página (landing do Instagram)
 
 # Permitir todos os bots de pesquisa principais
 User-agent: Googlebot
