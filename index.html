@@ -4414,6 +4414,7 @@ button[id^="lang-"]:hover{transform:scale(1.15)}
 
   function openWaitlist(){
     var o=document.getElementById('waitlist-overlay');
+    if(typeof gtag==='function'){ gtag('event','abrir_lista_espera',{event_category:'interesse',event_label:'lourinha'}); }
     o.style.display='flex';
     document.body.style.overflow='hidden';
     // repor estados
@@ -4471,6 +4472,8 @@ button[id^="lang-"]:hover{transform:scale(1.15)}
       });
       var data=await r.json();
       if(data && data.success){
+        // GA4: conversão (sem dados pessoais)
+        if(typeof gtag==='function'){ gtag('event','inscricao_lista_espera',{event_category:'conversao',event_label:'lourinha'}); }
         form.style.display='none';
         document.getElementById('waitlist-success').style.display='block';
         form.reset();
