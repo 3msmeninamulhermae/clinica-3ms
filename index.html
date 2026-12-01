@@ -49,274 +49,424 @@
 
   <!-- Schema.org / JSON-LD: MedicalBusiness + Person + WebSite + BreadcrumbList -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "MedicalBusiness",
-        "@id": "https://clinica3ms.pt/#organization",
-        "name": "Clínica 3m's",
-        "alternateName": "Clínica 3ms - Menina, Mulher e Mãe",
-        "url": "https://clinica3ms.pt/",
-        "logo": "https://clinica3ms.pt/images/favicon-180.png",
-        "image": "https://clinica3ms.pt/images/equipa.jpg",
-        "description": "Clínica de psicologia clínica em Odivelas, Portugal. Equipa de 20 psicólogas certificadas pela Ordem dos Psicólogos Portugueses e 1 médica psiquiatra. Especialidades: terapia individual, parental, casal, familiar, infantil, psiquiatria e online.",
-        "telephone": "+351915681207",
-        "email": "geral@3msmeninamulhermae.pt",
-        "priceRange": "€€",
-        "currenciesAccepted": "EUR",
-        "paymentAccepted": "MB WAY, Multibanco, Cartão de Crédito, Numerário",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Rua Alfredo Marceneiro, 12 Loja A",
-          "addressLocality": "Ramada",
-          "addressRegion": "Odivelas",
-          "postalCode": "2620-524",
-          "addressCountry": "PT"
-        },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": 38.787,
-          "longitude": -9.179
-        },
-        "openingHoursSpecification": [
-          {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
-            "opens": "09:30",
-            "closes": "19:00"
-          }
-        ],
-        "sameAs": [
-          "https://www.instagram.com/3ms.clinica/",
-          "https://www.instagram.com/3ms.taniacorreia/"
-        ],
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "5.0",
-          "reviewCount": "13",
-          "bestRating": "5",
-          "worstRating": "1"
-        },
-        "founder": {
-          "@type": "Person",
-          "@id": "https://clinica3ms.pt/#tania-correia"
-        },
-        "employee": [
-          {"@type":"Person","name":"Tânia Correia","jobTitle":"Psicóloga Clínica · Diretora Clínica","identifier":"OPP 24317"},
-          {"@type":"Person","name":"Bárbara Gama","jobTitle":"Psicóloga Clínica","identifier":"OPP 15180"},
-          {"@type":"Person","name":"Ana Miriam Barradas","jobTitle":"Psicóloga Clínica","identifier":"OPP 13879"},
-          {"@type":"Person","name":"Helena Oliveira","jobTitle":"Psicóloga Clínica","identifier":"OPP 13743"},
-          {"@type":"Person","name":"Francisca Oliveira","jobTitle":"Psicóloga Clínica","identifier":"OPP 29795"},
-          {"@type":"Person","name":"Cristina Andrade","jobTitle":"Psicóloga Clínica | Gestora Comunicação","identifier":"OPP 2639"},
-          {"@type":"Person","name":"Inês Fernandes","jobTitle":"Psicóloga Clínica | Gestora Conteúdo Digital","identifier":"OPP 32451"},
-          {"@type":"Person","name":"Adriana Fernandes","jobTitle":"Psicóloga Clínica","identifier":"OPP 29576"},
-          {"@type":"Person","name":"Ana Branquinho","jobTitle":"Psicóloga Clínica","identifier":"OPP 22815"},
-          {"@type":"Person","name":"Ana Luísa","jobTitle":"Psicóloga Clínica","identifier":"OPP 19402"},
-          {"@type":"Person","name":"Fernanda Lopes","jobTitle":"Psicóloga Clínica","identifier":"OPP 23026"},
-          {"@type":"Person","name":"Filipa Esteves","jobTitle":"Psicóloga Clínica","identifier":"OPP 29381"},
-          {"@type":"Person","name":"Inês Alves","jobTitle":"Psicóloga Clínica","identifier":"OPP 21931"},
-          {"@type":"Person","name":"Inês Martinho","jobTitle":"Psicóloga Clínica","identifier":"OPP 29833"},
-          {"@type":"Person","name":"Isabel Dias","jobTitle":"Psicóloga Clínica","identifier":"OPP 22084"},
-          {"@type":"Person","name":"Loide Anes","jobTitle":"Psicóloga Clínica","identifier":"OPP 16341"},
-          {"@type":"Person","name":"Marta Costa","jobTitle":"Psicóloga Clínica","identifier":"OPP 28792"},
-          {"@type":"Person","name":"Sofia Ramalho","jobTitle":"Psicóloga Clínica","identifier":"OPP 28842"},
-          {"@type":"Person","name":"Sofia Silveira","jobTitle":"Psicóloga Clínica · Sexologia & Terapia de Casal","identifier":"OPP 30485"}
-        ],
-        "medicalSpecialty": [
-          "PsychologyTherapy",
-          "ChildPsychology",
-          "FamilyTherapy",
-          "Psychotherapy"
-        ],
-        "availableService": [
-          {"@type":"MedicalProcedure","name":"Acompanhamento Psicológico Individual","procedureType":"Therapeutic"},
-          {"@type":"MedicalProcedure","name":"Terapia de Casal","procedureType":"Therapeutic"},
-          {"@type":"MedicalProcedure","name":"Aconselhamento Parental","procedureType":"Therapeutic"},
-          {"@type":"MedicalProcedure","name":"Psicologia Infantil","procedureType":"Therapeutic"},
-          {"@type":"MedicalProcedure","name":"Consulta de Psiquiatria","procedureType":"Therapeutic"},
-          {"@type":"MedicalProcedure","name":"Sexologia Clínica","procedureType":"Therapeutic"},
-          {"@type":"MedicalProcedure","name":"Orientação Vocacional","procedureType":"Diagnostic"},
-          {"@type":"MedicalProcedure","name":"Avaliação Psicológica","procedureType":"Diagnostic"}
-        ],
-        "areaServed": {
-          "@type": "Country",
-          "name": "Portugal"
-        },
-        "hasCredential": [
-          {
-            "@type": "EducationalOccupationalCredential",
-            "credentialCategory": "Licença de Funcionamento ERS",
-            "recognizedBy": {
-              "@type": "Organization",
-              "name": "Entidade Reguladora da Saúde"
-            },
-            "identifier": "E170663/2024"
-          }
-        ]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "MedicalClinic",
+        "MedicalBusiness"
+      ],
+      "@id": "https://clinica3ms.pt/#organization",
+      "name": "Clínica 3m's",
+      "alternateName": "Clínica 3ms - Menina, Mulher e Mãe",
+      "url": "https://clinica3ms.pt/",
+      "logo": "https://clinica3ms.pt/images/favicon-180.png",
+      "image": "https://clinica3ms.pt/images/equipa.jpg",
+      "description": "Clínica de psicologia clínica em Odivelas, Portugal. Equipa de 20 psicólogas certificadas pela Ordem dos Psicólogos Portugueses e 1 médica psiquiatra. Especialidades: terapia individual, parental, casal, familiar, infantil, psiquiatria e online.",
+      "telephone": "+351915681207",
+      "email": "geral@clinica3ms.pt",
+      "priceRange": "€€",
+      "currenciesAccepted": "EUR",
+      "paymentAccepted": "MB WAY, Multibanco, Cartão de Crédito, Numerário",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rua Alfredo Marceneiro, 12, Loja A",
+        "addressLocality": "Odivelas",
+        "addressRegion": "Lisboa",
+        "postalCode": "2620-524",
+        "addressCountry": "PT"
       },
-      {
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 38.8132464,
+        "longitude": -9.1876123
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "09:30",
+          "closes": "19:00"
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/3ms.clinica/",
+        "https://www.instagram.com/3ms.taniacorreia/",
+        "https://maps.google.com/?cid=12934301726621257797"
+      ],
+      "founder": {
         "@type": "Person",
-        "@id": "https://clinica3ms.pt/#tania-correia",
-        "name": "Tânia Correia",
-        "jobTitle": "Psicóloga Clínica · Diretora Clínica",
-        "description": "Psicóloga clínica, criadora da abordagem MAPA, autora de 3 livros best-seller (+16.000 exemplares vendidos), oradora e formadora.",
-        "url": "https://clinica3ms.pt/#tania",
-        "worksFor": {
-          "@id": "https://clinica3ms.pt/#organization"
+        "@id": "https://clinica3ms.pt/#tania-correia"
+      },
+      "employee": [
+        {
+          "@type": "Person",
+          "name": "Tânia Correia",
+          "jobTitle": "Psicóloga Clínica · Diretora Clínica",
+          "identifier": "OPP 24317"
         },
-        "knowsAbout": [
-          "Psicologia Clínica",
-          "Parentalidade Consciente",
-          "Terapia Perinatal",
-          "Trauma",
-          "Compassion Inquiry"
-        ],
-        "sameAs": [
-          "https://www.instagram.com/3ms.taniacorreia/"
-        ],
-        "alumniOf": "Faculdade de Psicologia da Universidade de Lisboa",
-        "hasCredential": {
+        {
+          "@type": "Person",
+          "name": "Bárbara Gama",
+          "jobTitle": "Psicóloga Clínica",
+          "identifier": "OPP 15180"
+        },
+        {
+          "@type": "Person",
+          "name": "Ana Miriam Barradas",
+          "jobTitle": "Psicóloga Clínica",
+          "identifier": "OPP 13879"
+        },
+        {
+          "@type": "Person",
+          "name": "Helena Oliveira",
+          "jobTitle": "Psicóloga Clínica",
+          "identifier": "OPP 13743"
+        },
+        {
+          "@type": "Person",
+          "name": "Francisca Oliveira",
+          "jobTitle": "Psicóloga Clínica",
+          "identifier": "OPP 29795"
+        },
+        {
+          "@type": "Person",
+          "name": "Cristina Andrade",
+          "jobTitle": "Psicóloga Clínica | Gestora Comunicação",
+          "identifier": "OPP 2639"
+        },
+        {
+          "@type": "Person",
+          "name": "Inês Fernandes",
+          "jobTitle": "Psicóloga Clínica | Gestora Conteúdo Digital",
+          "identifier": "OPP 32451"
+        },
+        {
+          "@type": "Person",
+          "name": "Adriana Fernandes",
+          "jobTitle": "Psicóloga Clínica",
+          "identifier": "OPP 29576"
+        },
+        {
+          "@type": "Person",
+          "name": "Ana Branquinho",
+          "jobTitle": "Psicóloga Clínica",
+          "identifier": "OPP 22815"
+        },
+        {
+          "@type": "Person",
+          "name": "Ana Luísa",
+          "jobTitle": "Psicóloga Clínica",
+          "identifier": "OPP 19402"
+        },
+        {
+          "@type": "Person",
+          "name": "Fernanda Lopes",
+          "jobTitle": "Psicóloga Clínica",
+          "identifier": "OPP 23026"
+        },
+        {
+          "@type": "Person",
+          "name": "Filipa Esteves",
+          "jobTitle": "Psicóloga Clínica",
+          "identifier": "OPP 29381"
+        },
+        {
+          "@type": "Person",
+          "name": "Inês Alves",
+          "jobTitle": "Psicóloga Clínica",
+          "identifier": "OPP 21931"
+        },
+        {
+          "@type": "Person",
+          "name": "Inês Martinho",
+          "jobTitle": "Psicóloga Clínica",
+          "identifier": "OPP 29833"
+        },
+        {
+          "@type": "Person",
+          "name": "Isabel Dias",
+          "jobTitle": "Psicóloga Clínica",
+          "identifier": "OPP 22084"
+        },
+        {
+          "@type": "Person",
+          "name": "Loide Anes",
+          "jobTitle": "Psicóloga Clínica",
+          "identifier": "OPP 16341"
+        },
+        {
+          "@type": "Person",
+          "name": "Marta Costa",
+          "jobTitle": "Psicóloga Clínica",
+          "identifier": "OPP 28792"
+        },
+        {
+          "@type": "Person",
+          "name": "Sofia Ramalho",
+          "jobTitle": "Psicóloga Clínica",
+          "identifier": "OPP 28842"
+        },
+        {
+          "@type": "Person",
+          "name": "Sofia Silveira",
+          "jobTitle": "Psicóloga Clínica · Sexologia & Terapia de Casal",
+          "identifier": "OPP 30485"
+        }
+      ],
+      "medicalSpecialty": [
+        "PsychologyTherapy",
+        "ChildPsychology",
+        "FamilyTherapy",
+        "Psychotherapy"
+      ],
+      "availableService": [
+        {
+          "@type": "MedicalProcedure",
+          "name": "Acompanhamento Psicológico Individual",
+          "procedureType": "Therapeutic"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "name": "Terapia de Casal",
+          "procedureType": "Therapeutic"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "name": "Aconselhamento Parental",
+          "procedureType": "Therapeutic"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "name": "Psicologia Infantil",
+          "procedureType": "Therapeutic"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "name": "Consulta de Psiquiatria",
+          "procedureType": "Therapeutic"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "name": "Sexologia Clínica",
+          "procedureType": "Therapeutic"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "name": "Orientação Vocacional",
+          "procedureType": "Diagnostic"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "name": "Avaliação Psicológica",
+          "procedureType": "Diagnostic"
+        }
+      ],
+      "areaServed": {
+        "@type": "Country",
+        "name": "Portugal"
+      },
+      "hasCredential": [
+        {
           "@type": "EducationalOccupationalCredential",
-          "credentialCategory": "Cédula Profissional OPP",
-          "identifier": "24317",
+          "credentialCategory": "Licença de Funcionamento ERS",
           "recognizedBy": {
             "@type": "Organization",
-            "name": "Ordem dos Psicólogos Portugueses"
+            "name": "Entidade Reguladora da Saúde"
+          },
+          "identifier": "E170663/2024"
+        }
+      ],
+      "hasMap": "https://maps.google.com/?cid=12934301726621257797"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://clinica3ms.pt/#tania-correia",
+      "name": "Tânia Correia",
+      "jobTitle": "Psicóloga Clínica · Diretora Clínica",
+      "description": "Psicóloga clínica, criadora da abordagem MAPA, autora de 3 livros best-seller (+16.000 exemplares vendidos), oradora e formadora.",
+      "url": "https://clinica3ms.pt/#tania",
+      "worksFor": {
+        "@id": "https://clinica3ms.pt/#organization"
+      },
+      "knowsAbout": [
+        "Psicologia Clínica",
+        "Parentalidade Consciente",
+        "Terapia Perinatal",
+        "Trauma",
+        "Compassion Inquiry"
+      ],
+      "sameAs": [
+        "https://www.instagram.com/3ms.taniacorreia/"
+      ],
+      "alumniOf": "Faculdade de Psicologia da Universidade de Lisboa",
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "Cédula Profissional OPP",
+        "identifier": "24317",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "Ordem dos Psicólogos Portugueses"
+        }
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://clinica3ms.pt/#livro-laboratorio",
+      "name": "Laboratório de Emoções",
+      "author": {
+        "@id": "https://clinica3ms.pt/#tania-correia"
+      },
+      "inLanguage": "pt-PT",
+      "bookFormat": "Paperback",
+      "url": "https://www.wook.pt/livro/laboratorio-de-emocoes-tania-correia/27181893",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Manuscrito Editora"
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://clinica3ms.pt/#livro-menina-mulher-mae",
+      "name": "Menina, Mulher e Mãe",
+      "author": {
+        "@id": "https://clinica3ms.pt/#tania-correia"
+      },
+      "inLanguage": "pt-PT",
+      "bookFormat": "Paperback",
+      "url": "https://www.wook.pt/livro/menina-mulher-e-mae-tania-correia/24356932",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Manuscrito Editora"
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://clinica3ms.pt/#livro-monstro",
+      "name": "Como Assustares um Monstro",
+      "author": {
+        "@id": "https://clinica3ms.pt/#tania-correia"
+      },
+      "inLanguage": "pt-PT",
+      "bookFormat": "Hardcover",
+      "audience": {
+        "@type": "PeopleAudience",
+        "suggestedMinAge": 4,
+        "suggestedMaxAge": 10
+      },
+      "url": "https://www.wook.pt/livro/como-assustares-um-monstro-tania-correia/30875362",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Manuscrito Editora"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://clinica3ms.pt/#faqs",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Com que frequência devem acontecer as sessões?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A periodicidade das sessões depende dos objectivos, da necessidade, da vontade e da disponibilidade de quem nos procura. Cada pessoa é única, o que significa que o seu processo terapêutico também o será. A periodicidade será decidida em conjunto pela pessoa em acompanhamento e pela psicóloga(o), podendo ser ajustada ao longo do tempo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Posso escolher o profissional com quem quero fazer o meu processo terapêutico?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. No último campo do formulário de inscrição, pode indicar a sua preferência. Importa referir que caso a psicóloga(o) acompanhe alguém com quem teve algum tipo de laço, esse acompanhamento não será viável — conforme previsto no código de ética da Ordem dos Psicólogos Portugueses."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como funciona a primeira sessão?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A primeira sessão é sobretudo um espaço de encontro e avaliação. A psicóloga(o) irá conhecer a sua história, os seus motivos e o que o/a trouxe até nós. Não há respostas certas ou erradas — é um espaço seguro para partilhar ao seu ritmo. No final, definem-se os objetivos e a melhor forma de avançar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como é que sei que a terapeuta domina a área que me levou a procurar acompanhamento?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A partir da descrição do motivo de procurar acompanhamento, é possível encaminhar para o elemento da equipa que mais domina as temáticas apontadas. Todas as colegas partilham a abordagem MAPA — a nossa forma comum de acolher e acompanhar — aplicando depois os modelos científicos da sua especialidade."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como funcionam as consultas online?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As consultas online são realizadas via Microsoft Teams, disponíveis em português, inglês e espanhol — a partir de qualquer parte do mundo. No caso de crianças, contacte a clínica para avaliar a possibilidade do formato online."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A terapia online é tão eficaz como a presencial?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. A investigação científica demonstra que a terapia online apresenta resultados equivalentes à terapia presencial para a maioria das situações. O que realmente importa é a qualidade da relação terapêutica — e essa constrói-se igualmente em formato digital."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Têm acordos com seguradoras?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A clínica 3m's não dispõe de nenhum acordo com seguradoras. Não obstante, a maioria das seguradoras permite o envio das facturas das sessões para comparticiparem a posteriori. Contacte a sua seguradora para saber a percentagem de comparticipação."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "As sessões são dedutíveis no IRS?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. As consultas de psicologia e psiquiatria são consideradas despesas de saúde e podem ser deduzidas no IRS. As faturas comunicam automaticamente à AT através do e-fatura."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "As sessões são confidenciais?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim, a confidencialidade é um princípio fundamental da prática psicológica. Toda a informação partilhada nas sessões é estritamente confidencial, de acordo com o Código Deontológico da Ordem dos Psicólogos Portugueses. Existem apenas exceções muito específicas previstas na lei, em situações de risco grave para a vida."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "E se eu não me sentir bem com a psicóloga que me foi atribuída?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A relação terapêutica é fundamental para o sucesso do processo. Se por algum motivo não se sentir bem com a psicóloga atribuída, comunique-o — faremos tudo ao nosso alcance para encontrar uma solução dentro da equipa."
           }
         }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://clinica3ms.pt/#website",
+      "url": "https://clinica3ms.pt/",
+      "name": "Clínica 3m's",
+      "description": "Site oficial da Clínica 3m's",
+      "publisher": {
+        "@id": "https://clinica3ms.pt/#organization"
       },
-      {
-        "@type": "Book",
-        "@id": "https://clinica3ms.pt/#livro-laboratorio",
-        "name": "Laboratório de Emoções",
-        "author": {"@id": "https://clinica3ms.pt/#tania-correia"},
-        "inLanguage": "pt-PT",
-        "bookFormat": "Paperback",
-        "url": "https://www.wook.pt/livro/laboratorio-de-emocoes-tania-correia/27181893",
-        "publisher": {"@type": "Organization", "name": "Manuscrito Editora"}
-      },
-      {
-        "@type": "Book",
-        "@id": "https://clinica3ms.pt/#livro-menina-mulher-mae",
-        "name": "Menina, Mulher e Mãe",
-        "author": {"@id": "https://clinica3ms.pt/#tania-correia"},
-        "inLanguage": "pt-PT",
-        "bookFormat": "Paperback",
-        "url": "https://www.wook.pt/livro/menina-mulher-e-mae-tania-correia/24356932",
-        "publisher": {"@type": "Organization", "name": "Manuscrito Editora"}
-      },
-      {
-        "@type": "Book",
-        "@id": "https://clinica3ms.pt/#livro-monstro",
-        "name": "Como Assustares um Monstro",
-        "author": {"@id": "https://clinica3ms.pt/#tania-correia"},
-        "inLanguage": "pt-PT",
-        "bookFormat": "Hardcover",
-        "audience": {"@type": "PeopleAudience", "suggestedMinAge": 4, "suggestedMaxAge": 10},
-        "url": "https://www.wook.pt/livro/como-assustares-um-monstro-tania-correia/30875362",
-        "publisher": {"@type": "Organization", "name": "Manuscrito Editora"}
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://clinica3ms.pt/#faqs",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Com que frequência devem acontecer as sessões?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A periodicidade das sessões depende dos objectivos, da necessidade, da vontade e da disponibilidade de quem nos procura. Cada pessoa é única, o que significa que o seu processo terapêutico também o será. A periodicidade será decidida em conjunto pela pessoa em acompanhamento e pela psicóloga(o), podendo ser ajustada ao longo do tempo."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Posso escolher o profissional com quem quero fazer o meu processo terapêutico?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Sim. No último campo do formulário de inscrição, pode indicar a sua preferência. Importa referir que caso a psicóloga(o) acompanhe alguém com quem teve algum tipo de laço, esse acompanhamento não será viável — conforme previsto no código de ética da Ordem dos Psicólogos Portugueses."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Como funciona a primeira sessão?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A primeira sessão é sobretudo um espaço de encontro e avaliação. A psicóloga(o) irá conhecer a sua história, os seus motivos e o que o/a trouxe até nós. Não há respostas certas ou erradas — é um espaço seguro para partilhar ao seu ritmo. No final, definem-se os objetivos e a melhor forma de avançar."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Como é que sei que a terapeuta domina a área que me levou a procurar acompanhamento?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A partir da descrição do motivo de procurar acompanhamento, é possível encaminhar para o elemento da equipa que mais domina as temáticas apontadas. Todas as colegas partilham a abordagem MAPA — a nossa forma comum de acolher e acompanhar — aplicando depois os modelos científicos da sua especialidade."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Como funcionam as consultas online?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "As consultas online são realizadas via Microsoft Teams, disponíveis em português, inglês e espanhol — a partir de qualquer parte do mundo. No caso de crianças, contacte a clínica para avaliar a possibilidade do formato online."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "A terapia online é tão eficaz como a presencial?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Sim. A investigação científica demonstra que a terapia online apresenta resultados equivalentes à terapia presencial para a maioria das situações. O que realmente importa é a qualidade da relação terapêutica — e essa constrói-se igualmente em formato digital."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Têm acordos com seguradoras?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A clínica 3m's não dispõe de nenhum acordo com seguradoras. Não obstante, a maioria das seguradoras permite o envio das facturas das sessões para comparticiparem a posteriori. Contacte a sua seguradora para saber a percentagem de comparticipação."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "As sessões são dedutíveis no IRS?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Sim. As consultas de psicologia e psiquiatria são consideradas despesas de saúde e podem ser deduzidas no IRS. As faturas comunicam automaticamente à AT através do e-fatura."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "As sessões são confidenciais?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Sim, a confidencialidade é um princípio fundamental da prática psicológica. Toda a informação partilhada nas sessões é estritamente confidencial, de acordo com o Código Deontológico da Ordem dos Psicólogos Portugueses. Existem apenas exceções muito específicas previstas na lei, em situações de risco grave para a vida."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "E se eu não me sentir bem com a psicóloga que me foi atribuída?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A relação terapêutica é fundamental para o sucesso do processo. Se por algum motivo não se sentir bem com a psicóloga atribuída, comunique-o — faremos tudo ao nosso alcance para encontrar uma solução dentro da equipa."
-            }
-          }
-        ]
-      },
-      {
-        "@type": "WebSite",
-        "@id": "https://clinica3ms.pt/#website",
-        "url": "https://clinica3ms.pt/",
-        "name": "Clínica 3m's",
-        "description": "Site oficial da Clínica 3m's",
-        "publisher": {
-          "@id": "https://clinica3ms.pt/#organization"
-        },
-        "inLanguage": "pt-PT"
-      }
-    ]
-  }
-  </script>  <style>.u0{text-decoration:none;background:white;border-radius:1.2rem;overflow:hidden;border:1px solid var(--sand);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}.u1{font-family:'Cormorant Garamond',serif;font-size:1rem;color:var(--dark);margin-bottom:.3rem}.u2{padding:.9rem 2rem;border-radius:2rem;background:var(--p);color:white;border:none;cursor:pointer;font-size:.8rem;font-weight:500;text-transform:uppercase;letter-spacing:.08em}.u3{background:var(--blush);border-radius:1.2rem;padding:1.5rem;border:1px solid var(--sand)}.u4{font-style:italic;color:var(--p)}.u5{font-size:.78rem;color:var(--mid);line-height:1.6}.u6{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;color:var(--dark);margin-bottom:1.5rem}.u7{font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--dark);margin-bottom:.4rem}.u8{padding:1.4rem;flex:1;display:flex;flex-direction:column;gap:.8rem}.u9{font-size:.95rem;font-weight:500;color:var(--dark);line-height:1.4}.u10{display:flex;align-items:flex-start;gap:1rem;padding:1.2rem 1.5rem;background:var(--blush);border-radius:1rem}.u11{font-size:.92rem;color:var(--mid);line-height:1.95;font-weight:300;margin-bottom:1.2rem}.u12{font-size:.65rem;letter-spacing:.15em;text-transform:uppercase;color:rgba(255,255,255,.7)}.u13{padding:.35rem .8rem;border-radius:2rem;background:var(--w);border:1px solid var(--sand);font-size:.75rem;color:var(--mid)}.u14{font-size:.82rem;color:var(--mid);line-height:1.6;flex:1}.u15{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,3.5vw,4rem);font-weight:300;color:var(--dark);line-height:1.1;margin-bottom:1.5rem}.u16{background:var(--pd);padding:.6rem 1rem;display:flex;align-items:center;gap:.5rem}.u17{font-size:.75rem;color:var(--p);font-weight:500}.u18{font-size:1.3rem;margin-bottom:.6rem}.u19{font-size:.92rem;color:var(--mid);line-height:1.95;font-weight:300;margin-bottom:2.5rem}.u20{font-size:.88rem;color:var(--mid);line-height:1.8;font-weight:300}.u21{display:flex;align-items:flex-start;gap:.9rem;padding:1.1rem 1.3rem;background:rgba(255,255,255,.07);border-radius:.9rem}.u22{margin-left:auto;font-size:.65rem;color:rgba(255,255,255,.5)}.u23{font-family:'Cormorant Garamond',serif;font-size:14rem;font-weight:300;color:rgba(255,255,255,.03);white-space:nowrap}.u24{background:rgba(255,255,255,.07);border-radius:1.2rem;padding:1.5rem 1.8rem;border:1px solid rgba(255,255,255,.1);display:flex;align-items:center;gap:1.2rem}.u25{width:6px;height:6px;border-radius:50%;background:var(--pl);flex-shrink:0;margin-top:.45rem}.u26{background:rgba(255,255,255,.07);border-radius:1rem;padding:1.4rem;border:1px solid rgba(255,255,255,.1)}.u27{padding:6rem 4rem;background:var(--w)}.u28{font-family:'Cormorant Garamond',serif;font-size:2.5rem;font-weight:300;color:rgba(255,255,255,.15);line-height:1;margin-bottom:.5rem}.u29{background:var(--w);border-radius:1.2rem;padding:1.5rem;border:1px solid var(--sand);display:flex;gap:.9rem;align-items:flex-start}*{margin:0;padding:0;box-sizing:border-box}:root{--p:#B8435A;--pd:#8C2F42;--pl:#D4687C;--blush:#F2E8E4;--sand:#E8D5C0;--cream:#FAF7F5;--w:#fff;--dark:#2D2D2D;--mid:#6B5B55;--light:#9C8880}html{scroll-behavior:smooth}body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--dark);overflow-x:hidden}a{text-decoration:none;color:inherit}nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:1rem 3rem;display:flex;justify-content:space-between;align-items:center;background:rgba(255,255,255,.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--sand)}.nav-logo{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:600;color:var(--p);letter-spacing:.05em;cursor:pointer}.nav-logo em{font-style:italic}.nav-links{display:flex;gap:1.6rem;list-style:none;align-items:center}.nav-links a{font-size:.73rem;color:var(--mid);letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:color .3s}.nav-links a:hover{color:var(--p)}.nav-cta{background:var(--p)!important;color:var(--w)!important;padding:.6rem 1.5rem;border-radius:2rem;display:inline-flex;align-items:center;gap:.45rem;font-weight:600;box-shadow:0 4px 14px rgba(184,67,90,.3)}.nav-cta:hover{background:var(--pd)!important}#nav-area-cliente{display:inline-flex!important;align-items:center;gap:.4rem;padding:.55rem 1.1rem;border-radius:2rem;border:1.5px solid var(--sand);color:var(--mid)!important;font-weight:500;transition:all .25s}#nav-area-cliente:hover{border-color:var(--p);color:var(--p)!important;background:var(--blush)}.nav-dropdown{position:relative}.nav-dropdown-toggle{display:inline-flex!important;align-items:center;gap:.3rem}.nav-dropdown-menu{position:absolute;top:calc(100% + .6rem);left:50%;background:var(--w);border:1px solid var(--sand);border-radius:.9rem;box-shadow:0 12px 32px rgba(44,26,22,.12);padding:.5rem;min-width:200px;list-style:none;opacity:0;visibility:hidden;transition:opacity .2s,transform .2s;transform:translateX(-50%) translateY(-6px);z-index:1001}
+      "inLanguage": "pt-PT"
+    }
+  ]
+}
+</script>  <style>.u0{text-decoration:none;background:white;border-radius:1.2rem;overflow:hidden;border:1px solid var(--sand);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}.u1{font-family:'Cormorant Garamond',serif;font-size:1rem;color:var(--dark);margin-bottom:.3rem}.u2{padding:.9rem 2rem;border-radius:2rem;background:var(--p);color:white;border:none;cursor:pointer;font-size:.8rem;font-weight:500;text-transform:uppercase;letter-spacing:.08em}.u3{background:var(--blush);border-radius:1.2rem;padding:1.5rem;border:1px solid var(--sand)}.u4{font-style:italic;color:var(--p)}.u5{font-size:.78rem;color:var(--mid);line-height:1.6}.u6{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;color:var(--dark);margin-bottom:1.5rem}.u7{font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--dark);margin-bottom:.4rem}.u8{padding:1.4rem;flex:1;display:flex;flex-direction:column;gap:.8rem}.u9{font-size:.95rem;font-weight:500;color:var(--dark);line-height:1.4}.u10{display:flex;align-items:flex-start;gap:1rem;padding:1.2rem 1.5rem;background:var(--blush);border-radius:1rem}.u11{font-size:.92rem;color:var(--mid);line-height:1.95;font-weight:300;margin-bottom:1.2rem}.u12{font-size:.65rem;letter-spacing:.15em;text-transform:uppercase;color:rgba(255,255,255,.7)}.u13{padding:.35rem .8rem;border-radius:2rem;background:var(--w);border:1px solid var(--sand);font-size:.75rem;color:var(--mid)}.u14{font-size:.82rem;color:var(--mid);line-height:1.6;flex:1}.u15{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,3.5vw,4rem);font-weight:300;color:var(--dark);line-height:1.1;margin-bottom:1.5rem}.u16{background:var(--pd);padding:.6rem 1rem;display:flex;align-items:center;gap:.5rem}.u17{font-size:.75rem;color:var(--p);font-weight:500}.u18{font-size:1.3rem;margin-bottom:.6rem}.u19{font-size:.92rem;color:var(--mid);line-height:1.95;font-weight:300;margin-bottom:2.5rem}.u20{font-size:.88rem;color:var(--mid);line-height:1.8;font-weight:300}.u21{display:flex;align-items:flex-start;gap:.9rem;padding:1.1rem 1.3rem;background:rgba(255,255,255,.07);border-radius:.9rem}.u22{margin-left:auto;font-size:.65rem;color:rgba(255,255,255,.5)}.u23{font-family:'Cormorant Garamond',serif;font-size:14rem;font-weight:300;color:rgba(255,255,255,.03);white-space:nowrap}.u24{background:rgba(255,255,255,.07);border-radius:1.2rem;padding:1.5rem 1.8rem;border:1px solid rgba(255,255,255,.1);display:flex;align-items:center;gap:1.2rem}.u25{width:6px;height:6px;border-radius:50%;background:var(--pl);flex-shrink:0;margin-top:.45rem}.u26{background:rgba(255,255,255,.07);border-radius:1rem;padding:1.4rem;border:1px solid rgba(255,255,255,.1)}.u27{padding:6rem 4rem;background:var(--w)}.u28{font-family:'Cormorant Garamond',serif;font-size:2.5rem;font-weight:300;color:rgba(255,255,255,.15);line-height:1;margin-bottom:.5rem}.u29{background:var(--w);border-radius:1.2rem;padding:1.5rem;border:1px solid var(--sand);display:flex;gap:.9rem;align-items:flex-start}*{margin:0;padding:0;box-sizing:border-box}:root{--p:#B8435A;--pd:#8C2F42;--pl:#D4687C;--blush:#F2E8E4;--sand:#E8D5C0;--cream:#FAF7F5;--w:#fff;--dark:#2D2D2D;--mid:#6B5B55;--light:#9C8880}html{scroll-behavior:smooth}body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--dark);overflow-x:hidden}a{text-decoration:none;color:inherit}nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:1rem 3rem;display:flex;justify-content:space-between;align-items:center;background:rgba(255,255,255,.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--sand)}.nav-logo{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:600;color:var(--p);letter-spacing:.05em;cursor:pointer}.nav-logo em{font-style:italic}.nav-links{display:flex;gap:1.6rem;list-style:none;align-items:center}.nav-links a{font-size:.73rem;color:var(--mid);letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:color .3s}.nav-links a:hover{color:var(--p)}.nav-cta{background:var(--p)!important;color:var(--w)!important;padding:.6rem 1.5rem;border-radius:2rem;display:inline-flex;align-items:center;gap:.45rem;font-weight:600;box-shadow:0 4px 14px rgba(184,67,90,.3)}.nav-cta:hover{background:var(--pd)!important}#nav-area-cliente{display:inline-flex!important;align-items:center;gap:.4rem;padding:.55rem 1.1rem;border-radius:2rem;border:1.5px solid var(--sand);color:var(--mid)!important;font-weight:500;transition:all .25s}#nav-area-cliente:hover{border-color:var(--p);color:var(--p)!important;background:var(--blush)}.nav-dropdown{position:relative}.nav-dropdown-toggle{display:inline-flex!important;align-items:center;gap:.3rem}.nav-dropdown-menu{position:absolute;top:calc(100% + .6rem);left:50%;background:var(--w);border:1px solid var(--sand);border-radius:.9rem;box-shadow:0 12px 32px rgba(44,26,22,.12);padding:.5rem;min-width:200px;list-style:none;opacity:0;visibility:hidden;transition:opacity .2s,transform .2s;transform:translateX(-50%) translateY(-6px);z-index:1001}
 .nav-dropdown::after{content:'';position:absolute;top:100%;left:0;right:0;height:.8rem;display:none}
 .nav-dropdown:hover::after{display:block}.nav-dropdown:hover .nav-dropdown-menu{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0)}.nav-dropdown-menu li a{display:block;padding:.6rem .9rem;border-radius:.5rem;font-size:.72rem;transition:background .15s,color .15s}.nav-dropdown-menu li a:hover{background:var(--blush);color:var(--p)}.page{display:none;padding-top:72px}.page.active{display:block}@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}.card{background:var(--w);border-radius:1rem;border:1px solid var(--sand);overflow:hidden;cursor:pointer;transition:transform .3s,box-shadow .3s}.card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(184,67,90,.1)}.card-photo{aspect-ratio:3/4;overflow:hidden;background:var(--blush)}.card-photo img{width:100%;height:100%;object-fit:cover;object-position:center top;transition:transform .4s;display:block}.card:hover .card-photo img{transform:scale(1.04)}.card-body{padding:.9rem}.card-name{font-family:'Cormorant Garamond',serif;font-size:1rem;color:var(--dark);margin-bottom:.2rem}.card-tag{font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--p)}.card-quote{font-size:.7rem;color:var(--mid);line-height:1.5;margin-top:.5rem;font-style:italic;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.card-opp{font-size:.62rem;color:var(--light);margin-top:.4rem}.ana-card{background:var(--w);border-radius:1.5rem;border:1.5px solid var(--p);overflow:hidden;cursor:pointer;transition:transform .3s,box-shadow .3s;position:relative}.ana-card:hover{transform:translateY(-5px);box-shadow:0 16px 40px rgba(184,67,90,.15)}.ana-photo{aspect-ratio:3/4;overflow:hidden;background:var(--blush)}.ana-photo img{width:100%;height:100%;object-fit:cover;object-position:center top;transition:transform .4s}.ana-card:hover .ana-photo img{transform:scale(1.04)}.ana-body{padding:1.3rem;background:var(--blush)}.ana-name{font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--dark);margin-bottom:.25rem}.ana-tag{font-size:.65rem;letter-spacing:.1em;text-transform:uppercase;color:var(--p)}.ana-ribbon{position:absolute;top:1rem;left:1rem;background:var(--p);color:white;font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;padding:.25rem .7rem;border-radius:2rem}.overlay{position:fixed;inset:0;background:rgba(44,26,22,.65);backdrop-filter:blur(6px);z-index:2000;display:none;align-items:center;justify-content:center;padding:2rem}.overlay.open{display:flex}.modal{background:var(--w);border-radius:1.5rem;max-width:800px;width:100%;max-height:90vh;overflow-y:auto;display:grid;grid-template-columns:280px 1fr;position:relative}.modal-photo{overflow:hidden;border-radius:1.5rem 0 0 1.5rem}.modal-photo img{width:100%;height:100%;min-height:400px;object-fit:cover;object-position:center top;display:block}.modal-body{padding:2.5rem;overflow-y:auto}.modal-close{position:absolute;top:1rem;right:1rem;width:32px;height:32px;border-radius:50%;background:var(--blush);border:none;cursor:pointer;font-size:1rem;color:var(--p);z-index:10;display:flex;align-items:center;justify-content:center}.modal-name{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;color:var(--dark);margin-bottom:.3rem}.modal-tag{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--p);margin-bottom:1.2rem}.modal-quote{font-family:'Cormorant Garamond',serif;font-size:.95rem;font-style:italic;color:var(--mid);line-height:1.8;margin-bottom:1.5rem;padding:1rem 1.2rem;background:var(--blush);border-left:2px solid var(--p);border-radius:0 .6rem .6rem 0}.cred-title{font-size:.65rem;letter-spacing:.15em;text-transform:uppercase;color:var(--light);margin-bottom:.8rem}.cred-item{display:flex;align-items:flex-start;gap:.6rem;font-size:.8rem;color:var(--mid);line-height:1.5;margin-bottom:.5rem}.cred-dot{width:7px;height:7px;border-radius:50%;background:var(--p);flex-shrink:0;margin-top:.35rem}.faq-item{background:var(--w);border-radius:1.2rem;border:1px solid var(--sand);margin-bottom:.8rem;overflow:hidden;transition:box-shadow .3s}.faq-item.open{box-shadow:0 8px 30px rgba(184,67,90,.08)}.faq-q{display:flex;justify-content:space-between;align-items:center;padding:1.6rem 2rem;cursor:pointer;gap:1rem}.faq-q-text{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--dark);line-height:1.4;transition:color .3s}.faq-item.open .faq-q-text{color:var(--p)}.faq-icon{width:32px;height:32px;border-radius:50%;background:var(--blush);display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .3s}.faq-item.open .faq-icon{background:var(--p)}.faq-icon svg{stroke:var(--p);transition:all .3s}.faq-item.open .faq-icon svg{stroke:white;transform:rotate(45deg)}.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease}.faq-item.open .faq-a{max-height:400px}.faq-a-inner{padding:1.2rem 2rem 1.6rem;font-size:.88rem;color:var(--mid);line-height:1.9;font-weight:300;border-top:1px solid var(--sand)}.cat-label{font-size:.67rem;letter-spacing:.22em;text-transform:uppercase;color:var(--p);margin:2.5rem 0 1.2rem;display:flex;align-items:center;gap:1rem}.cat-label::after{content:'';flex:1;height:1px;background:var(--sand)}.cat-label:first-child{margin-top:0}.spec-card{background:var(--w);border-radius:1rem;padding:1.2rem 1.4rem;border:1px solid var(--sand);cursor:pointer;transition:all .3s;position:relative;overflow:hidden}.spec-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:linear-gradient(to right,var(--pl),var(--pd));transform:scaleX(0);transform-origin:left;transition:transform .35s}.spec-card:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(184,67,90,.09)}.spec-card:hover::after{transform:scaleX(1)}.sec-label{font-size:.67rem;letter-spacing:.22em;text-transform:uppercase;color:var(--p);margin-bottom:.9rem}.sec-title{font-family:'Cormorant Garamond',serif;font-weight:300;color:var(--dark);line-height:1.2}.sec-title em{font-style:italic;color:var(--p)}.mq-dot{width:3px;height:3px;border-radius:50%;background:rgba(255,255,255,.5)}.esp-divider{width:3rem;height:2px;background:var(--p);margin-bottom:1.5rem}.step-title{font-size:.88rem;font-weight:500;color:white;margin-bottom:.2rem}.step-title-dark{font-size:.88rem;font-weight:500;color:var(--dark);margin-bottom:.2rem}.bullet-dot{width:6px;height:6px;border-radius:50%;background:var(--p);flex-shrink:0}.stat-box{padding:2.2rem 2rem;background:rgba(255,255,255,.82);border-radius:1.4rem;backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.6);transition:transform .2s,box-shadow .2s;cursor:default}.stat-box:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(184,67,87,.1)}.divider-line{flex:1;height:1px;background:var(--sand);display:inline-block}.bg-watermark{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none}.stat-num{font-family:'Cormorant Garamond',serif;font-size:4rem;font-weight:300;color:var(--p);line-height:1}.contact-list{display:flex;flex-direction:column;gap:.7rem;margin-bottom:1.5rem}.legal-idx-link{font-size:.74rem;color:var(--mid);text-decoration:none;padding:.35rem 0;border-bottom:1px solid var(--sand)}.mq-item{font-size:.67rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.8);display:flex;align-items:center;gap:1.5rem}.esp-hero{padding:6rem 4rem;background:var(--w);display:grid;grid-template-columns:1fr 1fr;gap:6rem;align-items:center}.esp-tagline{font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-style:italic;color:var(--mid);line-height:1.7}.avatar-sm{width:40px;height:40px;border-radius:50%;background:var(--blush);display:flex;align-items:center;justify-content:center;flex-shrink:0}.cred-dot{width:7px;height:7px;border-radius:50%;background:var(--p);flex-shrink:0;margin-top:.35rem}.mode-badge{padding:.4rem .9rem;border-radius:2rem;background:var(--w);border:1px solid var(--sand);font-size:.75rem}.white-card{background:var(--w);border-radius:1.5rem;padding:2.5rem;border:1px solid var(--sand)}.section-h3{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:400;color:var(--dark);line-height:1.3;margin-bottom:1.2rem}.step-circle{width:28px;height:28px;border-radius:50%;background:var(--blush);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-family:'Cormorant Garamond',serif;font-size:.9rem;color:var(--p)}.legal-box{background:var(--w);border-radius:1.2rem;padding:2rem 2.5rem;border:1px solid var(--sand);margin-bottom:1rem;position:relative;overflow:hidden}.legal-h3{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:400;color:var(--pd);margin-bottom:.8rem}.legal-p{font-size:.87rem;color:var(--mid);line-height:1.9;font-weight:300}.legal-p.mb7{margin-bottom:.7rem}.legal-p.mb8{margin-bottom:.8rem}.legal-li{font-size:.87rem;color:var(--mid);line-height:1.85;font-weight:300;margin-bottom:.4rem}.legal-li.sm{margin-bottom:.3rem}.legal-li.last{font-size:.87rem;color:var(--mid);line-height:1.85;font-weight:300}.legal-num{font-family:'Cormorant Garamond',serif;font-size:4rem;font-weight:300;color:rgba(184,67,90,.06);position:absolute;top:-.5rem;right:1rem;line-height:1}.legal-sub{font-size:.8rem;font-weight:500;color:var(--dark);margin-bottom:.5rem}.legal-sub.sm{margin-bottom:.4rem}.legal-ul{padding-left:1.2rem;margin-bottom:.8rem}.legal-ul-bare{padding-left:1.2rem}.esp-back-bar{padding:2rem 4rem;background:var(--blush);display:flex;align-items:center;gap:1rem;border-bottom:1px solid var(--sand)}.esp-back-btn{background:none;border:none;cursor:pointer;color:var(--p);font-size:.82rem}.esp-price-box{max-width:460px;background:rgba(255,255,255,.07);border-radius:1.5rem;padding:2rem;border:1px solid rgba(255,255,255,.12)}.price-row{display:flex;justify-content:space-between;padding:1rem 1.2rem;background:rgba(255,255,255,.06);border-radius:.8rem;margin-bottom:.7rem}.price-row.last{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.2rem;background:rgba(255,255,255,.06);border-radius:.8rem}.price-label{font-size:.8rem;color:rgba(255,255,255,.6);text-transform:uppercase;letter-spacing:.06em}.price-val{font-family:'Cormorant Garamond',serif;font-size:1.8rem;color:white;font-weight:300}.price-badge{padding:.25rem .7rem;border-radius:2rem;background:rgba(255,255,255,.1);font-size:.7rem;color:rgba(255,255,255,.8)}.btn-marcar{padding:.9rem 2rem;border-radius:2rem;background:white;color:var(--pd);border:none;cursor:pointer;font-size:.8rem;font-weight:500;text-transform:uppercase;letter-spacing:.08em}.esp-desc-box{background:var(--blush);border-radius:1.5rem;padding:2.5rem;border:1px solid var(--sand)}.esp-text{font-size:.88rem;color:var(--mid);line-height:1.85;font-weight:300}@media (max-width:900px){nav{padding:.8rem 1.5rem}.nav-links{display:none}.nav-links.mobile-open{display:flex;flex-direction:column;position:fixed;top:56px;left:0;right:0;background:rgba(255,255,255,.98);backdrop-filter:blur(12px);border-bottom:1px solid var(--sand);padding:1rem 1.5rem 1.5rem;z-index:999;gap:.2rem}.nav-links.mobile-open li a{font-size:.85rem;padding:.6rem 0;border-bottom:1px solid var(--sand);display:block}.nav-links.mobile-open .nav-dropdown-menu{position:static!important;transform:none!important;box-shadow:none!important;border:none!important;margin:0!important;min-width:auto!important;background:transparent!important;opacity:1!important;visibility:visible!important;max-height:0;overflow:hidden;padding:0 0 0 1rem!important;transition:max-height .3s ease}.nav-links.mobile-open .nav-dropdown.open .nav-dropdown-menu{max-height:320px}.nav-links.mobile-open .nav-dropdown-toggle svg{transition:transform .3s}.nav-links.mobile-open .nav-dropdown.open .nav-dropdown-toggle svg{transform:rotate(180deg)}.nav-links.mobile-open .nav-dropdown-toggle svg{display:inline-block}.nav-links.mobile-open li:last-child a{margin-top:.5rem;text-align:center;border-bottom:none;padding:.75rem 2.5rem !important;display:inline-block !important;width:auto !important;margin-left:auto !important;margin-right:auto !important;border-radius:2rem}#nav-hamburger{display:flex !important;align-items:center}}@media (max-width:1100px){#row-destaque-equipa{grid-template-columns:repeat(3,minmax(0,220px)) !important}}@media (max-width:768px){.page{padding-top:60px}section[style*="grid-template-columns:1fr 1fr"],div[style*="grid-template-columns:1fr 1fr"]{grid-template-columns:1fr !important;gap:2rem !important}section[style*="grid-template-columns:repeat(3"],div[style*="grid-template-columns:repeat(3"]{grid-template-columns:1fr !important}section[style*="grid-template-columns:repeat(4"],div[style*="grid-template-columns:repeat(4"]{grid-template-columns:1fr 1fr !important;gap:.8rem !important}section[style*="padding:8rem 4rem"],section[style*="padding:7rem 4rem"],section[style*="padding:6rem 4rem"],section[style*="padding:5rem 4rem"],section[style*="padding:4.5rem 4rem"],section[style*="padding:3.5rem 4rem"],section[style*="padding:3rem 4rem"],section[style*="padding:2.5rem 4rem"],section[style*="padding:1.5rem 4rem"],section[style*="padding:1.2rem 4rem"]{padding-left:1.5rem !important;padding-right:1.5rem !important}section[style*="padding:8rem 4rem"],section[style*="padding:7rem 4rem"],section[style*="padding:6rem 4rem"],section[style*="padding:5rem 4rem"],section[style*="padding:4.5rem 4rem"],section[style*="padding:3rem 4rem"]{padding-top:4rem !important}section[style*="grid-template-columns:200px 1fr"],section[style*="grid-template-columns:180px 1fr"]{grid-template-columns:1fr !important}div[style*="position:sticky"]{position:relative !important;top:auto !important;display:none}h1,h2[data-hx]{font-size:clamp(2rem,8vw,3rem) !important}h2{font-size:clamp(1.6rem,6vw,2.4rem) !important}#row1-equipa,#row2-equipa,#row3-equipa,#row4-equipa,#row-destaque-equipa{grid-template-columns:1fr 1fr !important}.modal{grid-template-columns:1fr !important;max-height:95vh}.modal-photo{display:none}.modal-body{padding:1.5rem}.lv-grid{grid-template-columns:1fr !important;padding:1rem !important}#page-livros .lv-card{margin-top:0 !important}.t-card{min-width:100% !important}section[style*="padding:0 4rem"]{padding-left:1.5rem !important;padding-right:1.5rem !important}#main-footer div[style*="grid-template-columns:2fr 1fr 1fr 1fr"]{grid-template-columns:1fr 1fr !important;gap:2rem !important}#cookie-banner{flex-direction:column !important;gap:1rem !important;padding:1.2rem !important}.faq-q{padding:1.2rem !important}.faq-q-text{font-size:.95rem !important}div[style*="grid-template-columns:repeat(3,1fr)"],div[style*="grid-template-columns:1fr 1fr 1fr"]{grid-template-columns:1fr !important}}@media (max-width:480px){#row1-equipa,#row2-equipa,#row3-equipa,#row4-equipa,#row-destaque-equipa{grid-template-columns:1fr !important}#main-footer div[style*="grid-template-columns:2fr 1fr 1fr 1fr"]{grid-template-columns:1fr !important}}.spec-card{background:var(--w);border-radius:1rem;padding:1.2rem 1.4rem;border:1px solid var(--sand);cursor:pointer;transition:all .3s;position:relative;overflow:hidden}.spec-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:linear-gradient(to right,var(--pl),var(--pd));transform:scaleX(0);transform-origin:left;transition:transform .35s}.spec-card:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(184,67,90,.09)}.spec-card:hover::after{transform:scaleX(1)}#page-livros{background:var(--cream)}.lv-stats-bar{display:grid;grid-template-columns:repeat(5,1fr);border-bottom:1px solid var(--sand);background:var(--w)}.lv-stat-cell{padding:2rem 1.5rem;text-align:center;border-right:1px solid var(--sand)}.lv-stat-cell:last-child{border-right:none}.lv-stat-num{font-family:'Cormorant Garamond',serif;font-size:2.2rem;font-weight:300;color:var(--p);line-height:1;margin-bottom:.3rem}.lv-stat-lbl{font-size:.6rem;letter-spacing:.15em;text-transform:uppercase;color:var(--light)}.lv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;padding:3rem 4rem;max-width:1200px;margin:0 auto}.lv-card{background:var(--w);border-radius:1.2rem;border:1px solid var(--sand);overflow:hidden;display:flex;flex-direction:column}.lv-card-cover{background:var(--blush);aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;padding:1.5rem 2rem}.lv-card-cover img{max-height:100%;max-width:65%;object-fit:contain;display:block;border-radius:.3rem;box-shadow:0 8px 24px rgba(44,26,22,.18)}.lv-card-badge{position:absolute;top:1rem;left:1rem;padding:.3rem .75rem;border-radius:2rem;font-size:.6rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase}.lv-badge-red{background:var(--p);color:white}.lv-badge-dark{background:#1a1a1a;color:white}.lv-badge-green{background:#2d6a4f;color:white}.lv-card-body{padding:1.8rem;flex:1;display:flex;flex-direction:column}.lv-card-year{font-size:.7rem;color:var(--light);letter-spacing:.1em;margin-bottom:.4rem}.lv-card-title{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:300;color:var(--dark);line-height:1.2;margin-bottom:.7rem}.lv-card-desc{font-size:.82rem;color:var(--mid);line-height:1.75;font-weight:300;margin-bottom:1.2rem;flex:1}.lv-card-meta{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:1rem;padding-top:.8rem;border-top:1px solid var(--sand)}.lv-card-meta-item{}.lv-card-meta-lbl{font-size:.58rem;letter-spacing:.15em;text-transform:uppercase;color:var(--light);margin-bottom:.2rem}.lv-card-meta-val{font-size:.82rem;color:var(--dark);font-weight:500}.lv-card-stores{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:1rem}.lv-card-store{font-size:.65rem;padding:.2rem .6rem;border-radius:2rem;background:var(--cream);border:1px solid var(--sand);color:var(--mid)}.lv-card-btn-main{display:flex;align-items:center;justify-content:center;padding:.85rem;border-radius:.8rem;background:var(--p);color:white;font-size:.72rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;margin-bottom:.5rem;transition:background .2s}.lv-card-btn-main:hover{background:var(--pd)}.lv-card-btns-row{display:flex;gap:.4rem}.lv-card-btn-sec{flex:1;display:flex;align-items:center;justify-content:center;padding:.7rem;border-radius:.8rem;background:var(--w);border:1px solid var(--sand);font-size:.65rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);text-decoration:none;transition:all .2s}.lv-card-btn-sec:hover{border-color:var(--p);color:var(--p)}@media (max-width:768px){.lv-stats-bar{grid-template-columns:repeat(2,1fr)}.lv-grid{grid-template-columns:1fr;padding:1.5rem;gap:1.5rem}/* Mobile fixes adicionais */body{overflow-x:hidden}.bg-watermark span,span[style*="font-size:14rem"],span[style*="font-size:16rem"],span[style*="font-size:18rem"]{font-size:6rem !important}.u23{font-size:6rem !important}#whatsapp-btn{bottom:5.5rem !important;right:1rem !important;width:56px !important;height:56px !important}#whatsapp-btn::before{display:none !important}
 #mobile-cta-bar{display:flex !important}
@@ -2401,7 +2551,7 @@ window.addEventListener('DOMContentLoaded', function(){
       <a href="https://www.noticiasaominuto.com/pais/2984752/preto-como-a-estrada-escola-usa-video-com-comparacoes-as-cores-da-pele" target="_blank" class="u0" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 12px 32px rgba(0,0,0,.1)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
         <!-- IMAGEM REAL: https://media-manager.noticiasaominuto.com/960/naom_69fa67a02697e.webp -->
         <div style="aspect-ratio:16/9;overflow:hidden;background:#f0f0f0;border-bottom:1px solid var(--sand)">
-          <img loading="lazy" decoding="async" src="https://media-manager.noticiasaominuto.com/960/naom_69fa67a02697e.webp" alt="Preto como a estrada - escola usa vídeo que indigna" style="width:100%;height:100%;object-fit:cover;">
+          <img onerror="this.onerror=null;this.style.visibility='hidden'" loading="lazy" decoding="async" src="https://media-manager.noticiasaominuto.com/960/naom_69fa67a02697e.webp" alt="Preto como a estrada - escola usa vídeo que indigna" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div style="background:#E07A00;padding:.6rem 1rem;display:flex;align-items:center;gap:.5rem">
           <span style="font-size:.65rem;letter-spacing:.15em;text-transform:uppercase;color:rgba(255,255,255,.9)">Notícias ao Minuto</span>
@@ -2416,7 +2566,7 @@ window.addEventListener('DOMContentLoaded', function(){
       <a href="https://radioelvas.com/2026/04/15/tania-correia-apresenta-livro-como-assustares-um-monstro-as-criancas-do-ensino-pre-escolar-de-elvas/" target="_blank" class="u0" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 12px 32px rgba(0,0,0,.1)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
         <!-- IMAGEM REAL: https://radioelvas.com/wp-content/uploads/2026/04/TaniaCorreiaSessoesDiaMundialLivroInfantil.jpg -->
         <div style="aspect-ratio:16/9;overflow:hidden;background:#f0f0f0;border-bottom:1px solid var(--sand)">
-          <img loading="lazy" decoding="async" src="https://radioelvas.com/wp-content/uploads/2026/04/TaniaCorreiaSessoesDiaMundialLivroInfantil.jpg" alt="Tânia Correia apresenta livro em Elvas" style="width:100%;height:100%;object-fit:cover;">
+          <img onerror="this.onerror=null;this.style.visibility='hidden'" loading="lazy" decoding="async" src="https://radioelvas.com/wp-content/uploads/2026/04/TaniaCorreiaSessoesDiaMundialLivroInfantil.jpg" alt="Tânia Correia apresenta livro em Elvas" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div style="background:#5C7A9F;padding:.6rem 1rem;display:flex;align-items:center;gap:.5rem">
           <span style="font-size:.65rem;letter-spacing:.15em;text-transform:uppercase;color:rgba(255,255,255,.9)">Rádio Elvas</span>
@@ -2431,7 +2581,7 @@ window.addEventListener('DOMContentLoaded', function(){
       <a href="https://www.noticiasaominuto.com/pais/2876408/maes-que-abandonam-bebes-nao-podemos-julgar-por-tras-ha-desespero" target="_blank" class="u0" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 12px 32px rgba(0,0,0,.1)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
         <!-- IMAGEM REAL: https://media-manager.noticiasaominuto.com/960/naom_68fbb6250a47a.webp -->
         <div style="aspect-ratio:16/9;overflow:hidden;background:#f0f0f0;border-bottom:1px solid var(--sand)">
-          <img loading="lazy" decoding="async" src="https://media-manager.noticiasaominuto.com/960/naom_68fbb6250a47a.webp" alt="Mães que abandonam bebés - artigo Notícias ao Minuto" style="width:100%;height:100%;object-fit:cover;">
+          <img onerror="this.onerror=null;this.style.visibility='hidden'" loading="lazy" decoding="async" src="https://media-manager.noticiasaominuto.com/960/naom_68fbb6250a47a.webp" alt="Mães que abandonam bebés - artigo Notícias ao Minuto" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div style="background:#E07A00;padding:.6rem 1rem;display:flex;align-items:center;gap:.5rem">
           <span style="font-size:.65rem;letter-spacing:.15em;text-transform:uppercase;color:rgba(255,255,255,.9)">Notícias ao Minuto</span>
@@ -3820,9 +3970,10 @@ function showPage(id, _fromPopstate) {
   // Atualizar URL e historial do browser (para Back/Forward funcionar)
   if(!_fromPopstate) {
     try {
-      const newUrl = (id === 'home') ? location.pathname : location.pathname + '#' + id;
+      const basePath = window.__paginaInicial ? '/' : location.pathname;
+      const newUrl = (id === 'home') ? basePath : basePath + '#' + id;
       const currentHash = location.hash.replace('#','');
-      const currentId = currentHash || 'home';
+      const currentId = currentHash || window.__paginaInicial || 'home';
       if(currentId !== id) {
         history.pushState({page: id}, '', newUrl);
       }
@@ -3848,7 +3999,11 @@ function showPage(id, _fromPopstate) {
       'termos':"Termos & Condições — Clínica 3m's",
       'litigios':"Litígios de Consumo — Clínica 3m's",
       'reclamacoes':"Livro de Reclamações — Clínica 3m's",
-      'livre-resolucao':"Direito de Livre Resolução — Clínica 3m's"
+      'livre-resolucao':"Direito de Livre Resolução — Clínica 3m's",
+      'esp-casal':"Terapia de Casal em Odivelas | Clínica 3m's",
+      'esp-crianca':"Psicologia Infantil e de Adolescentes em Odivelas | Clínica 3m's",
+      'esp-aval-tdah':"Avaliação de PHDA em Odivelas | Clínica 3m's",
+      'esp-parental':"Aconselhamento Parental em Odivelas | Clínica 3m's"
     };
     document.title = titles[id] || "Clínica 3m's";
   } catch(e){}
@@ -3886,7 +4041,7 @@ function showPage(id, _fromPopstate) {
 }
 // Reagir aos botões Back/Forward do browser
 window.addEventListener('popstate', function(e){
-  var id = (e.state && e.state.page) ? e.state.page : (location.hash.replace('#','') || 'home');
+  var id = (e.state && e.state.page) ? e.state.page : (location.hash.replace('#','') || window.__paginaInicial || 'home');
   if(pages.indexOf(id) === -1) id = 'home';
   showPage(id, true);
 });
@@ -3895,6 +4050,8 @@ window.addEventListener('DOMContentLoaded', function(){
   var hash = location.hash.replace('#','');
   if(hash && pages.indexOf(hash) !== -1 && hash !== 'home') {
     showPage(hash, true);
+  } else if(window.__paginaInicial) {
+    showPage(window.__paginaInicial, true);
   }
 });
 const team = [
