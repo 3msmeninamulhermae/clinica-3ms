@@ -4440,19 +4440,22 @@ button[id^="lang-"]:hover{transform:scale(1.15)}
       gtag('event', eventName, params || {});
     }
   }
+  // Disponível fora deste bloco (o formulário da newsletter usa-o)
+  window.track = track;
   document.addEventListener('click', function(e){
     var link = e.target.closest('a, button');
     if(!link) return;
     var href = (link.getAttribute('href') || '').toLowerCase();
     var txt = (link.textContent || '').trim().toLowerCase();
     var id = link.id || '';
+    var onclk = (link.getAttribute('onclick') || '').toLowerCase();
 
     // Área de Cliente — login de clientes existentes (NÃO é conversão)
     if(id === 'nav-area-cliente' || id === 'footer-area-cliente' || txt === 'área de cliente'){
       track('login_cliente', {event_category:'navegacao', event_label:'area_cliente'});
     }
     // Dar o Primeiro Passo (portal) — conversão real
-    else if(href.indexOf('portal.3msmeninamulhermae.pt') > -1 || txt.indexOf('primeiro passo') > -1){
+    else if(href.indexOf('portal.3msmeninamulhermae.pt') > -1 || onclk.indexOf('portal.3msmeninamulhermae.pt') > -1 || txt.indexOf('primeiro passo') > -1){
       track('marcar_consulta', {event_category:'conversao', event_label:'portal'});
     }
     // WhatsApp

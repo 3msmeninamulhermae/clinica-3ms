@@ -659,32 +659,80 @@
     </div>
   </footer>
 
-  <!-- TRACKING (Meta Pixel + GA4) -->
+  <!-- Meta Pixel: desactivado até haver Pixel ID -->
   <!--
   <script>
     !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
     fbq('init', 'COLOCAR_AQUI_O_PIXEL_ID');
     fbq('track', 'PageView');
   </script>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  -->
+
+  <!-- Google Analytics 4 com Consent Mode v2 (mesma propriedade e mesmo consentimento do site principal) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QNCDQKJ76N"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-    gtag('config', 'G-XXXXXXXXXX');
+    var savedConsent = null;
+    try { savedConsent = localStorage.getItem('3ms_cookie_consent'); } catch(e) {}
+    gtag('consent', 'default', {
+      'ad_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied',
+      'analytics_storage': (savedConsent === 'all') ? 'granted' : 'denied',
+      'functionality_storage': 'granted',
+      'security_storage': 'granted',
+      'wait_for_update': 500
+    });
+    gtag('config', 'G-QNCDQKJ76N', {
+      'anonymize_ip': true,
+      'cookie_flags': 'SameSite=None;Secure'
+    });
   </script>
-  -->
 
+  <!-- Aviso de cookies (só aparece a quem ainda não escolheu) -->
+  <div id="cookie-banner" style="position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#FFFFFF;border-top:1px solid rgba(139,48,65,.25);box-shadow:0 -6px 24px rgba(0,0,0,.08);padding:16px 20px;display:none;font-family:Inter,sans-serif">
+    <div style="max-width:720px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;justify-content:space-between">
+      <p style="margin:0;font-size:13px;line-height:1.5;color:#2C2C2A;flex:1 1 320px">Usamos cookies essenciais e, com o teu consentimento, cookies de análise (Google Analytics) para perceber como as pessoas chegam até nós. <a href="https://clinica3ms.pt/politica-de-privacidade" style="color:#B8435A">Saber mais</a></p>
+      <div style="display:flex;gap:8px">
+        <button type="button" onclick="escolherCookies('essential')" style="padding:9px 16px;border-radius:20px;border:1px solid rgba(139,48,65,.25);background:#FFFFFF;color:#2C2C2A;font-size:12px;cursor:pointer">Só essenciais</button>
+        <button type="button" onclick="escolherCookies('all')" style="padding:9px 16px;border-radius:20px;border:none;background:#B8435A;color:#FFFFFF;font-size:12px;cursor:pointer">Aceitar</button>
+      </div>
+    </div>
+  </div>
   <script>
-    document.querySelectorAll('.cta-wa').forEach(function(btn) {
-      btn.addEventListener('click', function() {
-        if (typeof fbq !== 'undefined') {
-          fbq('track', 'Lead', { source: 'whatsapp_button' });
-        }
-        if (typeof gtag !== 'undefined') {
-          gtag('event', 'whatsapp_click', { 'event_category': 'engagement' });
-        }
-      });
+    (function(){
+      var c = null;
+      try { c = localStorage.getItem('3ms_cookie_consent'); } catch(e) {}
+      if (!c) document.getElementById('cookie-banner').style.display = 'block';
+    })();
+    function escolherCookies(valor) {
+      try {
+        localStorage.setItem('3ms_cookie_consent', valor);
+        localStorage.setItem('3ms_cookie_date', new Date().toISOString());
+      } catch(e) {}
+      gtag('consent', 'update', { 'analytics_storage': valor === 'all' ? 'granted' : 'denied' });
+      document.getElementById('cookie-banner').style.display = 'none';
+    }
+  </script>
+
+  <!-- Conversões (mesmos nomes de eventos do site principal) -->
+  <script>
+    document.addEventListener('click', function(e) {
+      var link = e.target.closest('a');
+      if (!link) return;
+      var href = (link.getAttribute('href') || '').toLowerCase();
+      var nome = null, label = null;
+      if (href.indexOf('wa.me') > -1) { nome = 'clique_whatsapp'; label = 'comecar'; }
+      else if (href.indexOf('portal.3msmeninamulhermae.pt') > -1) { nome = 'marcar_consulta'; label = 'comecar'; }
+      else if (href.indexOf('tel:') === 0) { nome = 'clique_telefone'; label = 'comecar'; }
+      else if (href.indexOf('mailto:') === 0) { nome = 'clique_email'; label = 'comecar'; }
+      if (!nome) return;
+      gtag('event', nome, { event_category: 'conversao', event_label: label });
+      if (nome === 'clique_whatsapp' && typeof fbq !== 'undefined') {
+        fbq('track', 'Lead', { source: 'whatsapp_button' });
+      }
     });
   </script>
 
