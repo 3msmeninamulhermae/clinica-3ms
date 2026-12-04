@@ -4516,7 +4516,16 @@ button[id^="lang-"]:hover{transform:scale(1.15)}
         </div>
         <div>
           <label style="display:block;font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;color:var(--light);font-weight:500;margin-bottom:.4rem">O que procura <span style="color:var(--p)">*</span></label>
-          <textarea name="oque" rows="3" required placeholder="Ex.: avaliação para o meu filho, acompanhamento, terapia da fala…" class="wl-input" style="resize:vertical;min-height:70px"></textarea>
+          <select name="oque" required class="wl-input wl-select" style="cursor:pointer">
+            <option value="" disabled selected>Selecione uma opção…</option>
+            <option value="Psicologia — crianças e adolescentes">Psicologia — crianças e adolescentes</option>
+            <option value="Psicologia — adultos">Psicologia — adultos</option>
+            <option value="Terapia da fala">Terapia da fala</option>
+            <option value="Aconselhamento Psicológico Parental">Aconselhamento Psicológico Parental</option>
+            <option value="Avaliação psicológica">Avaliação psicológica (PHDA, aprendizagem, desenvolvimento…)</option>
+            <option value="Orientação vocacional">Orientação vocacional</option>
+            <option value="Outro / ainda não tenho a certeza">Outro / ainda não tenho a certeza</option>
+          </select>
         </div>
         <label style="display:flex;align-items:flex-start;gap:.6rem;cursor:pointer;margin-top:.2rem">
           <input name="consentimento" type="checkbox" required value="Sim" style="margin-top:.2rem;width:16px;height:16px;accent-color:var(--p);flex-shrink:0;cursor:pointer">
@@ -4548,6 +4557,8 @@ button[id^="lang-"]:hover{transform:scale(1.15)}
   .wl-input{width:100%;padding:.8rem .95rem;border:1px solid var(--sand);border-radius:.7rem;background:var(--cream);font-family:'DM Sans',sans-serif;font-size:.9rem;color:var(--dark);box-sizing:border-box;transition:border-color .2s,box-shadow .2s;-webkit-appearance:none}
   .wl-input::placeholder{color:var(--light);opacity:.7}
   .wl-input:focus{outline:none;border-color:var(--p);box-shadow:0 0 0 3px rgba(184,67,90,.12);background:#fff}
+  .wl-select{appearance:none;-webkit-appearance:none;-moz-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%239C8880' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .95rem center;padding-right:2.4rem}
+  .wl-select:invalid{color:var(--light)}
   @media(max-width:520px){#waitlist-overlay>div{max-height:94vh}}
   /* Filtros rápidos das especialidades */
   .esp-filtro-btn{padding:.55rem 1.2rem;border-radius:2rem;background:var(--w);border:1px solid var(--sand);color:var(--mid);font-family:'DM Sans',sans-serif;font-size:.78rem;font-weight:500;cursor:pointer;transition:all .2s;white-space:nowrap}
