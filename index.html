@@ -4515,6 +4515,10 @@ button[id^="lang-"]:hover{transform:scale(1.15)}
           <input name="telemovel" type="tel" required autocomplete="tel" placeholder="9XX XXX XXX" class="wl-input">
         </div>
         <div>
+          <label style="display:block;font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;color:var(--light);font-weight:500;margin-bottom:.4rem">Localidade <span style="color:var(--p)">*</span></label>
+          <input name="localidade" type="text" required autocomplete="address-level2" placeholder="Ex.: Lourinhã, Peniche, Torres Vedras…" class="wl-input">
+        </div>
+        <div>
           <label style="display:block;font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;color:var(--light);font-weight:500;margin-bottom:.4rem">O que procura <span style="color:var(--p)">*</span></label>
           <select name="oque" required class="wl-input wl-select" style="cursor:pointer">
             <option value="" disabled selected>Selecione uma opção…</option>
@@ -4628,6 +4632,7 @@ button[id^="lang-"]:hover{transform:scale(1.15)}
       "Nome": nome,
       "Email": email,
       "Telemóvel": (fd.get('telemovel')||'').toString().trim(),
+      "Localidade": (fd.get('localidade')||'').toString().trim(),
       "O que procura": (fd.get('oque')||'').toString().trim() || "(não indicado)",
       "Consentimento RGPD": (fd.get('consentimento')?"Sim":"Não"),
       "Origem": "Site clinica3ms.pt — cartão Lourinhã",
